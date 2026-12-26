@@ -1872,6 +1872,9 @@ was present (see [CVE-2021-44531][]). Applications that wish to accept
 added: v0.11.3
 changes:
   - version: REPLACEME
+    pr-url: https://github.com/nodejs/node/pull/XXXXX
+    description: The `blockList` option is now supported.
+  - version: REPLACEME
     pr-url: https://github.com/nodejs/node/pull/67618
     description: The `allowRenegotiation` option now defaults to `false`.
   - version: v27.0.0-alpha.0.2.0
@@ -1943,6 +1946,9 @@ changes:
     automatically end the writable side when the readable side ends. If the
     `socket` option is set, this option has no effect. See the `allowHalfOpen`
     option of [`net.Socket`][] for details. **Default:** `false`.
+  * `blockList` {net.BlockList} `blockList` can be used for disabling outbound
+    access to specific IP addresses, IP ranges, or IP subnets. This option is
+    ignored when a user-supplied `socket` is provided.
   * `rejectUnauthorized` {boolean} If not `false`, the server certificate is
     verified against the list of supplied CAs. An `'error'` event is emitted if
     verification fails; `err.code` contains the OpenSSL error code. **Default:**

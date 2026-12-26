@@ -71,6 +71,9 @@ to customize how TLS connections are established.
 
 <!-- YAML
 changes:
+  - version: REPLACEME
+    pr-url: https://github.com/nodejs/node/pull/XXXXX
+    description: The `blockList` option is now honored.
   - version:
     - v24.5.0
     - v22.21.0
@@ -99,6 +102,8 @@ changes:
     extension).
 
     See [`Session Resumption`][] for information about TLS session reuse.
+  * `blockList` {net.BlockList} `blockList` can be used for disabling outbound
+    access to specific IP addresses, IP ranges, or IP subnets.
 
 Requests that specify a custom `checkServerIdentity` option are not eligible
 for connection reuse or TLS session reuse by an `https.Agent`, unless the
